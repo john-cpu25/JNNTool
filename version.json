@@ -1,13 +1,13 @@
 {
-    "version":  "2.9.0",
+    "version":  "2.10.0",
     "releaseDate":  "2026-12-09",
     "manifestUrl":  "https://raw.githubusercontent.com/john-cpu25/JNNTool/main/version.json",
-    "downloadUrl":  "https://github.com/john-cpu25/JNNTool/releases/download/v2.9.0/JNNToolSetup_v2.9.0.msi",
+    "downloadUrl":  "https://github.com/john-cpu25/JNNTool/releases/download/v2.10.0/JNNToolSetup_v2.10.0.msi",
     "changelog":  [
-                      "Them panel ETABS: ETABS to Revit (doc thang mo hinh ETABS dang mo) va Revit to ETABS (kiem tra mo hinh tinh toan, tu sua, xuat sang ETABS)",
-                      "Them JNN MCP Server: cho AI dieu khien Revit qua JNNTool, ve mong tu CAD",
-                      "Them Beam to Floor, Beam to Beam, Column to Beam (canh cao do dam va cot)",
-                      "Fit Scope Box: ap dung cho mat dung va mat cat",
-                      "Updater: sua link du phong khi khong doc duoc thong tin phien ban"
+                      "Revit to ETABS: them lenh Move 2 diem",
+                      "Revit to ETABS: bat diem (snap) khi keo, ve, cat va Move",
+                      "Revit to ETABS: sua loi cat san bang duong thang",
+                      "Revit to ETABS: them Split all floors at beams (tach toan bo san theo dam)",
+                      "Revit to ETABS: Extrusion dung duoc o Plan va Elev"
                   ]
 }
