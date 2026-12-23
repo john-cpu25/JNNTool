@@ -1,12 +1,13 @@
 {
-    "version":  "2.11.0",
-    "releaseDate":  "2026-12-17",
+    "version":  "2.12.0",
+    "releaseDate":  "2026-12-23",
     "manifestUrl":  "https://raw.githubusercontent.com/john-cpu25/JNNTool/main/version.json",
-    "downloadUrl":  "https://github.com/john-cpu25/JNNTool/releases/download/v2.11.0/JNNToolSetup_v2.11.0.msi",
+    "downloadUrl":  "https://github.com/john-cpu25/JNNTool/releases/download/v2.12.0/JNNToolSetup_v2.12.0.msi",
     "changelog":  [
-                      "JNN MCP: dung mo hinh Revit tu ban ve CAD (luoi truc, level, cot, dam, san)",
-                      "JNN MCP: ve duong cheo ky hieu cho lo mo Shaft",
-                      "JNN MCP: doc va sua ghi chu, chu thich trong view",
-                      "JNN MCP Server: cap nhat danh sach lenh"
+                      "JNN Rebar - Beam Drawing (moi): ve thep dam lien tuc nhieu nhip, ban ve 2D, thep 3D, bang cat thep",
+                      "JNN Rebar - Column: co chai, noi so le, dai C, bang cat thep, ve trien khai cot 2D, giao dien 3 tab",
+                      "Copy Views to File (moi): copy Legend, Drafting View va sheet sang file Revit khac dang mo",
+                      "Color Elements (moi): to mau cot, dam, san, tuong, mong, cau thang theo mau tu chon",
+                      "Import E2K: Preview va Build nhanh hon, Concrete Only / Steel Only, Brace, Disallow steel join, Batch create"
                   ]
 }
