@@ -1,12 +1,11 @@
 {
-    "version":  "2.13.0",
-    "releaseDate":  "2026-12-29",
+    "version":  "2.14.0",
+    "releaseDate":  "2027-01-02",
     "manifestUrl":  "https://raw.githubusercontent.com/john-cpu25/JNNTool/main/version.json",
-    "downloadUrl":  "https://github.com/john-cpu25/JNNTool/releases/download/v2.13.0/JNNToolSetup_v2.13.0.msi",
+    "downloadUrl":  "https://github.com/john-cpu25/JNNTool/releases/download/v2.14.0/JNNToolSetup_v2.14.0.msi",
     "changelog":  [
-                      "Boundary Align: che do Theo truc - chi chon truc, tu tim dam, cot, vach/tuong tren truc va ap mep vao truc; mong doi theo cot",
-                      "JNN MCP: tao va liet ke view, sheet, dat view len sheet",
-                      "JNN MCP: reload va doi duong dan link CAD",
-                      "JNN MCP: tag dam hang loat va chong de tag"
+                      "Export IFC View (moi): xuat IFC chi gom cau kien nhin thay trong active view, co tuy chon cat theo section box",
+                      "Import E2K: sua cot tron - Preview ve dung hinh tron, chi ghep voi type Revit tron",
+                      "JNN MCP: gop san cham nhau cung Floor Type va cao do"
                   ]
 }
